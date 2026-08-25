@@ -1,6 +1,7 @@
    body {
             background-color: lightblue;
             background-image:url(wallpaper.jpg.jpg);
+
             background-size: cover;
             background-repeat: no-repeat;
             background-position: center;
@@ -44,6 +45,5 @@
             background-color: darkgreen;
         }
         div {
-           background-color: royalblue;
            display:block;
         }
